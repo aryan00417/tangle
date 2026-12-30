@@ -1,0 +1,118 @@
+.card {
+  position: relative;
+  background-color: var(--paper-bright);
+  border: 2.5px solid var(--ink);
+  box-shadow: var(--shadow-md);
+  border-radius: 6px 12px 7px 10px / 10px 6px 11px 7px;
+  padding: var(--space-4);
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+.closeBtn {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 1.5px dashed rgba(17, 17, 17, 0.4);
+  border-radius: 8px;
+}
+
+.closeBtn:hover {
+  background-color: var(--paper-shade);
+  border-style: solid;
+}
+
+.prompt {
+  font-weight: 700;
+  font-size: var(--text-base);
+  margin-bottom: var(--space-3);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.optBtn {
+  min-height: 44px;
+  width: 100%;
+  text-align: left;
+  padding: 0.6rem 0.85rem;
+  font-size: var(--text-sm);
+  line-height: 1.35;
+  background-color: var(--paper);
+  border: 2px solid var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+  border-radius: 6px 10px 7px 8px;
+}
+
+.optBtn:hover:not(:disabled) {
+  background-color: var(--paper-shade);
+  transform: translate(-1px, -1px);
+}
+
+.optPicked {
+  background-color: var(--ink);
+  color: var(--paper-bright);
+  box-shadow: 2px 2px 0 var(--thread-line);
+}
+
+.optCorrect {
+  background-color: var(--paper-bright);
+  border-color: var(--thread);
+  border-width: 2.5px;
+}
+
+.result {
+  margin-top: var(--space-3);
+  padding: 0.65rem 0.8rem;
+  background-color: var(--paper);
+  border-left: 3.5px solid var(--thread-line);
+  font-size: var(--text-sm);
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.stamp {
+  font-family: var(--font-stamp);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+}
+
+.split {
+  display: grid;
+  gap: 0.55rem;
+}
+
+@media (min-width: 560px) {
+  .split {
+    grid-template-columns: 1fr 1fr;
+  }
+}

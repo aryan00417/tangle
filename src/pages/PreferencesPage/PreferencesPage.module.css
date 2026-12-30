@@ -1,0 +1,115 @@
+.page {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-4) 7.5rem;
+}
+
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  text-decoration: none;
+  letter-spacing: -0.04em;
+}
+
+.stamp {
+  font-family: var(--font-stamp);
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+}
+
+.title {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 0.94;
+  margin-top: var(--space-3);
+}
+
+.lead {
+  color: var(--ink-soft);
+  max-width: 50ch;
+  margin-top: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+
+.list {
+  display: grid;
+  gap: var(--space-3);
+}
+
+@media (min-width: 680px) {
+  .list {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+  }
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: 0.7rem 0.85rem;
+  background-color: var(--paper-bright);
+  border: 2px solid var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+  border-radius: 6px 10px 7px 9px;
+}
+
+.rowSelected {
+  box-shadow: 3px 3px 0 var(--thread-line);
+}
+
+.softToggle {
+  min-height: 44px;
+  padding: 0 0.7rem;
+  font-family: var(--font-stamp);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  border: 1.5px dashed rgba(17, 17, 17, 0.5);
+  background-color: var(--paper);
+  color: var(--ink-soft);
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.softActive {
+  border-style: solid;
+  border-color: var(--thread);
+  color: var(--thread);
+  background-color: var(--paper-bright);
+}
+
+.softHard {
+  border-style: solid;
+  border-color: var(--ink);
+  background-color: var(--ink);
+  color: var(--paper-bright);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}

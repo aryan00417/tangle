@@ -1,0 +1,263 @@
+.page {
+  position: relative;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-4) 7rem;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-8);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+
+.headerLinks {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.stampLink {
+  font-family: var(--font-stamp);
+  font-size: var(--text-xs);
+  color: var(--ink-soft);
+  text-decoration: underline;
+  text-decoration-style: dashed;
+  min-height: var(--tap-min);
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.4rem;
+}
+
+/* Scrapbook hero — deliberately asymmetric */
+.hero {
+  position: relative;
+  display: grid;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+@media (min-width: 860px) {
+  .hero {
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: var(--space-8);
+  }
+}
+
+.heroLeft {
+  position: relative;
+  z-index: 3;
+}
+
+.headline {
+  font-size: clamp(2.9rem, 8.8vw, 6.2rem);
+  line-height: 0.89;
+  letter-spacing: -0.048em;
+  margin-top: var(--space-4);
+}
+
+.wavyRed {
+  color: var(--thread);
+  text-decoration: underline;
+  text-decoration-style: wavy;
+  text-decoration-thickness: 5px;
+  text-underline-offset: 6px;
+}
+
+.sub {
+  font-size: var(--text-lg);
+  color: var(--ink-soft);
+  max-width: 38ch;
+  margin-top: var(--space-5);
+  line-height: 1.5;
+}
+
+.ctaRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.resumeNote {
+  margin-top: var(--space-3);
+  font-family: var(--font-stamp);
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+}
+
+.heroRight {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.floatingTag {
+  align-self: flex-end;
+  margin-bottom: -18px;
+  margin-right: 8px;
+  z-index: 6;
+}
+
+.miniTicket {
+  max-width: 280px;
+  align-self: flex-start;
+  margin-top: -22px;
+  margin-left: 12px;
+  z-index: 6;
+}
+
+.miniTicketTitle {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: -0.03em;
+  margin: 0.25rem 0;
+}
+
+.miniTicketBody {
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+}
+
+.weave {
+  margin: var(--space-6) 0 var(--space-8);
+}
+
+/* Asymmetric scrapbook explainer of the 4 modes (never a 3-col uniform grid) */
+.modesIntro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.sectionHeading {
+  font-size: clamp(2rem, 5vw, 3.3rem);
+  line-height: 0.94;
+  max-width: 14ch;
+}
+
+.stamp {
+  font-family: var(--font-stamp);
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.collageRowA {
+  display: grid;
+  gap: var(--space-6);
+  margin-bottom: var(--space-6);
+}
+
+@media (min-width: 820px) {
+  .collageRowA {
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: start;
+  }
+
+  .offsetDown {
+    margin-top: var(--space-8);
+  }
+}
+
+.collageRowB {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 820px) {
+  .collageRowB {
+    grid-template-columns: 0.82fr 1.18fr;
+    align-items: start;
+  }
+
+  .offsetUp {
+    margin-top: -1rem;
+  }
+}
+
+.modeCardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.modeTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  letter-spacing: -0.035em;
+  line-height: 1;
+  margin-bottom: var(--space-2);
+}
+
+.modeCopy {
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+  margin-bottom: var(--space-4);
+  max-width: 46ch;
+}
+
+.modeMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.closingBand {
+  margin-top: var(--space-10);
+  display: grid;
+  gap: var(--space-5);
+  align-items: center;
+}
+
+@media (min-width: 780px) {
+  .closingBand {
+    grid-template-columns: 1.3fr 0.7fr;
+  }
+}
+
+.closingTitle {
+  font-size: clamp(1.85rem, 4.2vw, 2.9rem);
+  line-height: 0.96;
+  margin: var(--space-3) 0;
+}
+
+.closingCopy {
+  font-size: var(--text-base);
+  color: var(--ink-soft);
+  max-width: 46ch;
+}
+
+.closingSide {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}

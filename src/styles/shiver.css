@@ -1,0 +1,140 @@
+/* ===================================================================
+   Tangle Shiver / Line-Boil Motion System
+   Controlled globally via [data-shiver="on" | "off"] on <html>
+   and automatically disabled under prefers-reduced-motion: reduce.
+   =================================================================== */
+
+@keyframes tangle-boil-card {
+  0% {
+    transform: translate(0px, 0px) rotate(var(--tilt, 0deg));
+  }
+  25% {
+    transform: translate(-0.4px, 0.35px) rotate(calc(var(--tilt, 0deg) + 0.22deg));
+  }
+  50% {
+    transform: translate(0.45px, -0.25px) rotate(calc(var(--tilt, 0deg) - 0.18deg));
+  }
+  75% {
+    transform: translate(-0.25px, -0.4px) rotate(calc(var(--tilt, 0deg) + 0.14deg));
+  }
+  100% {
+    transform: translate(0px, 0px) rotate(var(--tilt, 0deg));
+  }
+}
+
+@keyframes tangle-boil-ink {
+  0% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+  33% {
+    transform: translate(0.45px, -0.3px) rotate(0.28deg);
+  }
+  66% {
+    transform: translate(-0.35px, 0.4px) rotate(-0.22deg);
+  }
+  100% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+}
+
+@keyframes tangle-boil-wiggle {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-0.8px) rotate(-0.45deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+
+@keyframes tangle-thread-pulse {
+  0%,
+  100% {
+    stroke-dashoffset: 0;
+  }
+  50% {
+    stroke-dashoffset: 2;
+  }
+}
+
+/* Active shiver state */
+[data-shiver='on'] .shiver-card {
+  animation: tangle-boil-card 0.56s steps(4, end) infinite;
+  animation-delay: var(--shiver-delay, 0s);
+}
+
+[data-shiver='on'] .shiver-ink {
+  display: inline-block;
+  animation: tangle-boil-ink 0.48s steps(3, end) infinite;
+  animation-delay: var(--shiver-delay, 0s);
+}
+
+[data-shiver='on'] .shiver-wiggle {
+  animation: tangle-boil-wiggle 0.42s steps(2, end) infinite;
+  animation-delay: var(--shiver-delay, 0s);
+}
+
+/* Swap pre-baked SVG wobble filter seeds only on small borders/icons */
+@keyframes tangle-filter-boil {
+  0% {
+    filter: url(#tangle-wobble-0);
+  }
+  33% {
+    filter: url(#tangle-wobble-1);
+  }
+  66% {
+    filter: url(#tangle-wobble-2);
+  }
+  100% {
+    filter: url(#tangle-wobble-0);
+  }
+}
+
+[data-shiver='on'] .shiver-filter {
+  animation: tangle-filter-boil 0.52s steps(1, end) infinite;
+  animation-delay: var(--shiver-delay, 0s);
+}
+
+/* Static resting tilt when shiver is off */
+[data-shiver='off'] .shiver-card {
+  transform: rotate(var(--tilt, 0deg));
+  animation: none !important;
+}
+
+[data-shiver='off'] .shiver-ink,
+[data-shiver='off'] .shiver-wiggle,
+[data-shiver='off'] .shiver-filter {
+  animation: none !important;
+}
+
+/* Stepped button squash shared helper */
+.squash-press {
+  transition:
+    transform 120ms steps(2, end),
+    box-shadow 120ms steps(2, end);
+}
+
+.squash-press:active:not(:disabled) {
+  transform: rotate(var(--tilt, 0deg)) translate(2.5px, 2.5px) scale(0.97, 0.94);
+  box-shadow: var(--shadow-press);
+}
+
+/* Respect OS reduced-motion preference unconditionally */
+@media (prefers-reduced-motion: reduce) {
+  .shiver-card,
+  .shiver-ink,
+  .shiver-wiggle,
+  .shiver-filter {
+    animation: none !important;
+  }
+
+  .shiver-card {
+    transform: rotate(var(--tilt, 0deg));
+  }
+
+  .squash-press {
+    transition: none;
+  }
+}

@@ -1,0 +1,31 @@
+.ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--thread-line);
+  border-radius: 52% 48% 55% 45% / 47% 53% 46% 54%;
+  pointer-events: none;
+  z-index: var(--z-cursor);
+  transform: translate3d(-100px, -100px, 0);
+  transition: width 120ms steps(2, end), height 120ms steps(2, end), opacity 160ms ease;
+  opacity: 0;
+  mix-blend-mode: multiply;
+}
+
+.visible {
+  opacity: 0.9;
+}
+
+.active {
+  width: 34px;
+  height: 34px;
+  border-width: 2.5px;
+}
+
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .ring {
+    display: none;
+  }
+}

@@ -1,0 +1,186 @@
+.page {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-4) 7.5rem;
+}
+
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  text-decoration: none;
+  letter-spacing: -0.04em;
+}
+
+.headerRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.title {
+  font-size: clamp(2.1rem, 5.4vw, 3.6rem);
+  line-height: 0.92;
+  margin-top: var(--space-3);
+}
+
+.sub {
+  color: var(--ink-soft);
+  max-width: 44ch;
+  margin-top: var(--space-2);
+}
+
+.stamp {
+  font-family: var(--font-stamp);
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+}
+
+/* Warm corkboard surface holding anonymous pinned cards */
+.board {
+  position: relative;
+  padding: var(--space-6) var(--space-4);
+  background-color: var(--paper-shade);
+  border: 2.5px solid var(--ink);
+  box-shadow: var(--shadow-lg);
+  border-radius: 7px 12px 6px 10px / 10px 6px 11px 7px;
+  background-image:
+    radial-gradient(rgba(17, 17, 17, 0.08) 1px, transparent 0),
+    radial-gradient(rgba(17, 17, 17, 0.05) 1px, transparent 0);
+  background-size: 20px 20px, 13px 13px;
+  background-position: 0 0, 7px 9px;
+}
+
+.boardThreads {
+  display: none;
+}
+
+@media (min-width: 820px) {
+  .board {
+    padding: var(--space-8) var(--space-6);
+  }
+
+  .boardThreads {
+    display: block;
+    margin: -1.2rem 0 -0.8rem;
+  }
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 760px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-8) var(--space-6);
+  }
+
+  .stagger {
+    margin-top: var(--space-6);
+  }
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.nickRow {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.avatarBadge {
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--ink);
+  border-radius: 48% 52% 45% 55%;
+  background-color: var(--illus-lavender);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 2px 2px 0 var(--ink);
+  flex-shrink: 0;
+}
+
+.nickname {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.whyBox {
+  padding: 0.65rem 0.8rem;
+  background-color: var(--paper);
+  border-left: 3.5px solid var(--thread-line);
+  margin: var(--space-3) 0;
+  font-size: var(--text-sm);
+  color: var(--ink);
+}
+
+.snippet {
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+  margin-bottom: var(--space-3);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: var(--space-4);
+}
+
+.rhythmRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: 1.5px dashed rgba(17, 17, 17, 0.25);
+  margin-bottom: var(--space-4);
+}
+
+.cardActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.bannerRow {
+  margin-bottom: var(--space-6);
+  display: grid;
+  gap: var(--space-5);
+  align-items: center;
+}
+
+@media (min-width: 780px) {
+  .bannerRow {
+    grid-template-columns: 1.25fr 0.75fr;
+  }
+}

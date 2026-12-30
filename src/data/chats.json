@@ -1,0 +1,92 @@
+[
+  {
+    "id": "c_moth",
+    "userId": "u_moth",
+    "mode": "blind",
+    "knotLooseness": 0.62,
+    "myUntie": false,
+    "theirUntie": true,
+    "untied": false,
+    "unread": true,
+    "lastActive": "4m ago",
+    "messages": [
+      {
+        "id": "m1",
+        "sender": "system",
+        "text": "You tied a blind thread with moth_tea. Photos stay tucked until you both untie."
+      },
+      {
+        "id": "m2",
+        "sender": "them",
+        "text": "Okay important opening question: overhead light haters club — are you a floor lamp person or a fairy lights survivor?",
+        "time": "9:14 p.m."
+      },
+      {
+        "id": "m3",
+        "sender": "me",
+        "text": "Strictly one warm thrift-store lamp pointed at the wall like a cave.",
+        "time": "9:16 p.m."
+      },
+      {
+        "id": "m4",
+        "sender": "them",
+        "text": "Immediately moved you up two spots in the playlist queue. Also I'm down to untie whenever you feel like it — zero rush.",
+        "time": "9:18 p.m."
+      }
+    ]
+  },
+  {
+    "id": "c_toast",
+    "userId": "u_toast",
+    "mode": "blind",
+    "knotLooseness": 0.28,
+    "myUntie": false,
+    "theirUntie": false,
+    "untied": false,
+    "unread": false,
+    "lastActive": "1h ago",
+    "messages": [
+      {
+        "id": "m1",
+        "sender": "system",
+        "text": "Blind thread started. Chat or play a quick game to loosen the knot."
+      },
+      {
+        "id": "m2",
+        "sender": "them",
+        "text": "Wait you also picked 'finish the bad movie and roast every line'? Name your worst 10/10 watch.",
+        "time": "7:42 p.m."
+      }
+    ]
+  },
+  {
+    "id": "c_moss",
+    "userId": "u_moss",
+    "mode": "classic",
+    "knotLooseness": 1,
+    "myUntie": true,
+    "theirUntie": true,
+    "untied": true,
+    "unread": false,
+    "lastActive": "Yesterday",
+    "messages": [
+      {
+        "id": "m1",
+        "sender": "system",
+        "text": "You sent a thread to Mina's brunch confession voice note."
+      },
+      {
+        "id": "m2",
+        "sender": "me",
+        "text": "Calling a 45-minute egg queue a psychological experiment is the funniest thing I heard this week.",
+        "time": "Yesterday"
+      },
+      {
+        "id": "m3",
+        "sender": "them",
+        "text": "I stand by every syllable. Good bakery counter + bench > crowded brunch table every time.",
+        "time": "Yesterday"
+      }
+    ]
+  }
+]

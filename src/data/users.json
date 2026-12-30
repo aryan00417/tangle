@@ -1,0 +1,193 @@
+[
+  {
+    "id": "u_moth",
+    "nickname": "moth_tea",
+    "name": "Jules",
+    "age": 22,
+    "distance": "1.2 km",
+    "pronouns": "they/them",
+    "blindAvailable": true,
+    "classicAvailable": true,
+    "whyYouTwo": "You both stay up past 2 a.m. reorganizing playlists and consider overhead lighting a felony.",
+    "sharedInterests": ["Late-night coffee", "Record shops", "Dry humor", "Rain walks"],
+    "rhythm": [0.35, 0.58, 0.44, 0.86, 0.72, 0.94],
+    "avatarVariant": "glasses_bob",
+    "portraitScene": "vinyl_balcony",
+    "moodLabel": "Softly awake",
+    "blindSnippet": "Looking for someone to split one over-priced pastry with and quietly judge movie trailers.",
+    "classicBlocks": [
+      {
+        "id": "b1",
+        "type": "photo",
+        "variant": "vinyl_balcony",
+        "caption": "Sunday flea market score (it skips twice on track 4)",
+        "stamp": "Roll 09 · 35mm"
+      },
+      {
+        "id": "b2",
+        "type": "prompt",
+        "label": "Small green flag I fall for instantly",
+        "text": "When someone hears a weird sound outside and pauses mid-sentence just to investigate with me."
+      },
+      {
+        "id": "b3",
+        "type": "voice",
+        "duration": "0:28",
+        "title": "My controversial iced-coffee ranking",
+        "transcript": "If the cup doesn't sound like a maraca when you shake it, it's basically room-temp milk."
+      },
+      {
+        "id": "b4",
+        "type": "list",
+        "label": "Three things currently in my tote bag",
+        "items": ["Half-finished zine", "Three identical lip balms", "A receipt I swore I'd keep"]
+      },
+      {
+        "id": "b5",
+        "type": "sticker",
+        "text": "Ask me about the worst haircut of 2021."
+      }
+    ],
+    "tags": ["smoke_free", "city_walk", "night_owl", "music_nerd", "slow_burn"]
+  },
+  {
+    "id": "u_toast",
+    "nickname": "toast_radio",
+    "name": "Ravi",
+    "age": 24,
+    "distance": "2.6 km",
+    "pronouns": "he/him",
+    "blindAvailable": true,
+    "classicAvailable": true,
+    "whyYouTwo": "Both picked 'duck under an awning and talk' and secretly love bad movies more than prestige cinema.",
+    "sharedInterests": ["Basement gigs", "Spicy noodles", "Thrift racks", "Parallel play"],
+    "rhythm": [0.48, 0.36, 0.72, 0.56, 0.89, 0.76],
+    "avatarVariant": "cap_headphones",
+    "portraitScene": "late_diner",
+    "moodLabel": "Running late by 4 mins",
+    "blindSnippet": "Will happily bring you gas-station sour candy if you let me talk about one terrible band for 10 minutes.",
+    "classicBlocks": [
+      {
+        "id": "b1",
+        "type": "photo",
+        "variant": "late_diner",
+        "caption": "2 a.m. booth right after a garage set",
+        "stamp": "Disposable #3"
+      },
+      {
+        "id": "b2",
+        "type": "prompt",
+        "label": "Unfairly proud of",
+        "text": "Making one garlic-chili noodle bowl that has saved four separate friend group moods."
+      },
+      {
+        "id": "b3",
+        "type": "video",
+        "duration": "0:06",
+        "caption": "Tiny shaky clip of my neighbor's cat knocking over a fern",
+        "variant": "cat_fern"
+      },
+      {
+        "id": "b4",
+        "type": "freeform",
+        "text": "I'm not super slick on first dates. Expect slight hand-waving, genuine questions, and me offering to split the fries immediately."
+      },
+      {
+        "id": "b5",
+        "type": "list",
+        "label": "Ideal low-budget date rotation",
+        "items": ["Free gallery + roast one painting", "Rainy bookshop swap", "Empty bus at dusk"]
+      }
+    ],
+    "tags": ["city_walk", "spontaneous", "music_nerd", "cats_ok", "no_small_talk"]
+  },
+  {
+    "id": "u_moss",
+    "nickname": "moss_ticket",
+    "name": "Mina",
+    "age": 21,
+    "distance": "0.9 km",
+    "pronouns": "she/her",
+    "blindAvailable": true,
+    "classicAvailable": true,
+    "whyYouTwo": "Matched on 'subtitles always ON', quiet side-street walks, and remembering oddly specific drink orders.",
+    "sharedInterests": ["Used paperbacks", "Hot tea", "Film photos", "Quiet corners"],
+    "rhythm": [0.22, 0.45, 0.61, 0.58, 0.84, 0.91],
+    "avatarVariant": "scarf_bun",
+    "portraitScene": "rain_window",
+    "moodLabel": "Reading in a booth",
+    "blindSnippet": "Quiet until you mention a niche hobby, then I will ask seven follow-up questions in a row.",
+    "classicBlocks": [
+      {
+        "id": "b1",
+        "type": "photo",
+        "variant": "rain_window",
+        "caption": "My favorite table before the 4 p.m. crowd arrives",
+        "stamp": "Cafeteria corner"
+      },
+      {
+        "id": "b2",
+        "type": "prompt",
+        "label": "The quickest way to win me over",
+        "text": "Hand me a book with tiny pencil underlines in the margins and refuse to explain which one made you cry."
+      },
+      {
+        "id": "b3",
+        "type": "voice",
+        "duration": "0:19",
+        "title": "Honest confession about brunch",
+        "transcript": "Standing in a 45-minute line for eggs is a psychological experiment I decline to join."
+      },
+      {
+        "id": "b4",
+        "type": "sticker",
+        "text": "Will trade doodles on receipts for iced matcha."
+      }
+    ],
+    "tags": ["smoke_free", "slow_burn", "cats_ok", "quiet_mornings", "no_small_talk"]
+  },
+  {
+    "id": "u_lamp",
+    "nickname": "lamp_noise",
+    "name": "Devon",
+    "age": 23,
+    "distance": "3.4 km",
+    "pronouns": "he/they",
+    "blindAvailable": true,
+    "classicAvailable": true,
+    "whyYouTwo": "Both said 'show up with soup and vanish gently' is peak affection and despise flaky texting.",
+    "sharedInterests": ["Arcades", "Board games", "Late walks", "Cooking for two"],
+    "rhythm": [0.62, 0.51, 0.77, 0.42, 0.82, 0.88],
+    "avatarVariant": "curls_hoodie",
+    "portraitScene": "arcade_glow",
+    "moodLabel": "Between shifts",
+    "blindSnippet": "Looking for someone who wants an actual teammate for trivia, errands, and terrible sci-fi.",
+    "classicBlocks": [
+      {
+        "id": "b1",
+        "type": "photo",
+        "variant": "arcade_glow",
+        "caption": "Unbeaten at air hockey in this exact basement",
+        "stamp": "Token #12"
+      },
+      {
+        "id": "b2",
+        "type": "prompt",
+        "label": "A tiny hill I will die on",
+        "text": "Outdoor shoes stop at the door. I don't care how cool the boots are."
+      },
+      {
+        "id": "b3",
+        "type": "list",
+        "label": "Things I'll happily do for you",
+        "items": ["Kill the hallway spider calmly", "Build the weird flat-pack shelf", "Split the dessert even if you said 'just a bite'"]
+      },
+      {
+        "id": "b4",
+        "type": "freeform",
+        "text": "Slow to text during work shifts, aggressively attentive once I'm off. If we click, I'll actually plan the second date."
+      }
+    ],
+    "tags": ["smoke_free", "spontaneous", "wants_honesty", "city_walk", "cats_ok"]
+  }
+]

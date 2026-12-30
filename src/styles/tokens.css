@@ -1,0 +1,71 @@
+:root {
+  /* Palette — strict risograph paper, ink, and one vermilion red */
+  --paper: #edeae4;
+  --paper-bright: #f5f2ec;
+  --paper-shade: #ded8ce;
+  --paper-edge: #cfc8bc;
+
+  --ink: #111111;
+  --ink-soft: #544f47;
+  --ink-muted: #69635a;
+
+  /* Sole UI accent: vermilion red tuned to pass WCAG AA with --paper-bright text (4.65:1) */
+  --thread: #c93325;
+  /* Pure bright vermilion reserved for drawn thread strokes, knots & graphic marks */
+  --thread-line: #d63a2b;
+
+  /* Illustration-only colors — NEVER use in UI chrome */
+  --illus-periwinkle: #9fb0de;
+  --illus-lavender: #c9bee3;
+
+  /* Typography */
+  --font-display: 'Bricolage Grotesque', 'Arial Narrow', 'Impact', sans-serif;
+  --font-body: 'Atkinson Hyperlegible', 'Trebuchet MS', sans-serif;
+  --font-stamp: 'IBM Plex Mono', 'Courier New', monospace;
+
+  /* Fluid type scale */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.2rem;      /* 19.2px */
+  --text-xl: 1.55rem;     /* 24.8px */
+  --text-2xl: clamp(1.85rem, 3.8vw, 2.6rem);
+  --text-hero: clamp(2.85rem, 8.2vw, 6rem);
+
+  /* Spacing rhythm */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.35rem;
+  --space-6: 1.85rem;
+  --space-8: 2.6rem;
+  --space-10: 3.75rem;
+  --space-12: 5.5rem;
+
+  /* Borders & hard offset ink shadows (zero blur) */
+  --stroke-thin: 1.5px;
+  --stroke: 2px;
+  --stroke-thick: 2.75px;
+  --shadow-sm: 3px 3px 0 var(--ink);
+  --shadow-md: 4px 4px 0 var(--ink);
+  --shadow-lg: 6px 6px 0 var(--ink);
+  --shadow-press: 1px 1px 0 var(--ink);
+
+  /* Sizing */
+  --tap-min: 44px;
+  --container-max: 1120px;
+
+  /* Z-layers */
+  --z-thread: 1;
+  --z-card: 5;
+  --z-tape: 8;
+  --z-nav: 40;
+  --z-cursor: 90;
+  --z-overlay: 100;
+
+  /* Wobble filter handles (defined in WobbleDefs SVG) */
+  --wobble-a: url(#tangle-wobble-0);
+  --wobble-b: url(#tangle-wobble-1);
+  --wobble-c: url(#tangle-wobble-2);
+}

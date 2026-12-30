@@ -1,0 +1,14 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+}
+
+.svg {
+  overflow: visible;
+}
+
+.loop {
+  transition: d 220ms steps(2, end);
+}

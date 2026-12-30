@@ -1,0 +1,110 @@
+{
+  "defaultCityId": "local",
+  "cities": [
+    {
+      "id": "local",
+      "label": "Your city",
+      "note": "Rename this in Safety & Settings or switch a neighborhood preset."
+    },
+    {
+      "id": "rainy_quarter",
+      "label": "Rainy Quarter",
+      "note": "Bookshops, dim basements, and late noodle counters."
+    },
+    {
+      "id": "harbor_side",
+      "label": "Harbor Side",
+      "note": "Boardwalks, flea markets, and outdoor projector nights."
+    }
+  ],
+  "places": [
+    {
+      "id": "p_1",
+      "cityId": "local",
+      "title": "Paper Cup Espresso",
+      "kind": "cafe",
+      "icon": "coffee",
+      "distance": "0.4 km from both",
+      "when": "Open until 11 p.m.",
+      "why": "You both hate bright overhead lights and love quiet corner booths.",
+      "note": "No laptops after 7 p.m., two good armchairs near the heater."
+    },
+    {
+      "id": "p_2",
+      "cityId": "local",
+      "title": "Basement Vinyl Swap",
+      "kind": "event",
+      "icon": "music",
+      "distance": "1.1 km from both",
+      "when": "Sat · 6 p.m.",
+      "why": "Easy side-by-side browsing when eye contact feels like a lot.",
+      "note": "Bring one record you're willing to trade. Free iced tea."
+    },
+    {
+      "id": "p_3",
+      "cityId": "local",
+      "title": "Cheap Matinee: 90s Sci-Fi",
+      "kind": "concert",
+      "icon": "ticket",
+      "distance": "1.8 km from both",
+      "when": "Sun · 2:30 p.m.",
+      "why": "Peak 'roast every bad line after the credits' energy.",
+      "note": "Velvet seats, slightly sticky floor, honest popcorn."
+    },
+    {
+      "id": "p_4",
+      "cityId": "local",
+      "title": "Late-Night Noodle Window",
+      "kind": "cafe",
+      "icon": "clock",
+      "distance": "0.9 km from both",
+      "when": "Fri–Sun · until 1 a.m.",
+      "why": "Both picked spicy noodles + walking home slowly after.",
+      "note": "Standing bar outside with an awning if it rains."
+    },
+    {
+      "id": "p_5",
+      "cityId": "rainy_quarter",
+      "title": "Margin Notes Bookshop",
+      "kind": "event",
+      "icon": "note",
+      "distance": "0.5 km from both",
+      "when": "Daily · until 9 p.m.",
+      "why": "Used paperbacks with mystery underlines already included.",
+      "note": "Pick a book under $10 for each other, no peaking till coffee."
+    },
+    {
+      "id": "p_6",
+      "cityId": "rainy_quarter",
+      "title": "Tiny Room Indie Set",
+      "kind": "concert",
+      "icon": "ticket",
+      "distance": "1.4 km from both",
+      "when": "Fri · 8:30 p.m.",
+      "why": "Both want one shaky 8-second clip and ringing ears.",
+      "note": "Doors at 8. Bring earplugs and small bills for merch."
+    },
+    {
+      "id": "p_7",
+      "cityId": "harbor_side",
+      "title": "Pier Arcade & Soda Counter",
+      "kind": "event",
+      "icon": "dice",
+      "distance": "0.7 km from both",
+      "when": "Open until midnight",
+      "why": "Air hockey settles debates faster than texting.",
+      "note": "Quarters only. Terrible root beer floats."
+    },
+    {
+      "id": "p_8",
+      "cityId": "harbor_side",
+      "title": "Blanket Projector Night",
+      "kind": "concert",
+      "icon": "camera",
+      "distance": "2.0 km from both",
+      "when": "Sat · dusk",
+      "why": "Parallel play outdoors with zero pressure to fill silences.",
+      "note": "Bring one extra sweater and a bag of sour candy."
+    }
+  ]
+}

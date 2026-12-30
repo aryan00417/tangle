@@ -1,0 +1,112 @@
+.button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: var(--tap-min);
+  padding: 0.68rem 1.28rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  text-decoration: none;
+  border: 2.5px solid var(--ink);
+  box-shadow: var(--shadow-md);
+  transform: rotate(var(--tilt, 0deg));
+  background-color: var(--paper-bright);
+  color: var(--ink);
+  border-radius: 5px 10px 6px 11px / 9px 5px 10px 6px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.button:hover:not(:disabled) {
+  transform: rotate(calc(var(--tilt, 0deg) * 0.45)) translate(-1px, -2px);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.button:active:not(:disabled) {
+  transform: rotate(var(--tilt, 0deg)) translate(2.5px, 2.5px) scale(0.97, 0.94);
+  box-shadow: var(--shadow-press);
+}
+
+/* Primary CTA: red slab, chunky ink border, tilted slightly, knot sticker on left */
+.primary {
+  --tilt: -1.8deg;
+  background-color: var(--thread);
+  color: var(--paper-bright);
+  padding: 0.72rem 1.4rem 0.72rem 1rem;
+  border-width: 2.75px;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.primary:hover:not(:disabled) {
+  background-color: var(--thread-line);
+}
+
+/* Secondary: white/paper sticker with a red dot */
+.secondary {
+  --tilt: 1.2deg;
+  background-color: var(--paper-bright);
+  color: var(--ink);
+}
+
+.redDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 56% 44% 52% 48%;
+  background-color: var(--thread-line);
+  border: 1.5px solid var(--ink);
+  flex-shrink: 0;
+}
+
+/* Ink variant for dark sticker buttons */
+.ink {
+  --tilt: -0.9deg;
+  background-color: var(--ink);
+  color: var(--paper-bright);
+  border-color: var(--ink);
+  box-shadow: 4px 4px 0 var(--thread-line);
+}
+
+/* Quiet ghost/outline sticker */
+.ghost {
+  --tilt: 0.4deg;
+  background-color: transparent;
+  color: var(--ink);
+  border-style: dashed;
+  box-shadow: none;
+}
+
+.ghost:hover:not(:disabled) {
+  background-color: var(--paper-shade);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Compact button size (still keeps 44px min tap target!) */
+.sm {
+  font-size: 0.9rem;
+  padding: 0.5rem 0.95rem;
+}
+
+.knotWrap {
+  display: inline-flex;
+  background-color: var(--paper-bright);
+  border: 2px solid var(--ink);
+  border-radius: 48% 52% 45% 55%;
+  padding: 2px;
+  margin-left: -2px;
+  transform: rotate(-6deg);
+}
+
+.fullWidth {
+  width: 100%;
+}

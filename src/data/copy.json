@@ -1,0 +1,28 @@
+{
+  "states": {
+    "empty": {
+      "label": "Nothing pinned yet",
+      "title": "Quiet table, two empty chairs.",
+      "body": "Either nobody fits your current filters, or you haven't tied a thread yet. Loosen one filter to soft and check back.",
+      "scene": "cafe"
+    },
+    "loading": {
+      "label": "Still unspooling",
+      "title": "Untangling a small knot of paper.",
+      "body": "No spinning wheels here. Just give us a breath to line the cards up.",
+      "scene": "notes"
+    },
+    "error": {
+      "label": "Thread slipped",
+      "title": "That page wandered off the corkboard.",
+      "body": "Nothing you wrote was lost. Try nudging the button below or come back to the hallway in a second.",
+      "scene": "hallway"
+    }
+  },
+  "safety": {
+    "intro": "Tangle is supposed to feel easy to leave, easy to pause, and honest about what stays private. No guilt pop-ups, no dark patterns.",
+    "pauseCopy": "While paused, nobody new sees your card in Blind or Classic. People you're already talking to keep their threads.",
+    "hideCopy": "Keep your profile away from people you already know or specific nicknames.",
+    "reportNote": "Frontend prototype: reports and blocks update your local session immediately without sending anything to a server."
+  }
+}

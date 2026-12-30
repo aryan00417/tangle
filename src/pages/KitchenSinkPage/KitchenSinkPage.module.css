@@ -1,0 +1,279 @@
+.page {
+  position: relative;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4) 7rem;
+}
+
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+.brandLockup {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+}
+
+.brandWord {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.55rem;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.stamp {
+  font-family: var(--font-stamp);
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hero {
+  position: relative;
+  display: grid;
+  gap: var(--space-6);
+  margin-bottom: var(--space-6);
+}
+
+@media (min-width: 820px) {
+  .hero {
+    grid-template-columns: 1.25fr 0.75fr;
+    align-items: end;
+  }
+}
+
+.headline {
+  font-size: var(--text-hero);
+  line-height: 0.9;
+  letter-spacing: -0.045em;
+  max-width: 11ch;
+}
+
+.redWord {
+  color: var(--thread);
+  text-decoration: underline;
+  text-decoration-thickness: 5px;
+  text-decoration-style: wavy;
+  text-underline-offset: 6px;
+}
+
+.lead {
+  font-size: var(--text-lg);
+  color: var(--ink-soft);
+  max-width: 38ch;
+  margin-top: var(--space-4);
+}
+
+.heroAside {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.heroNoteText {
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+  margin-top: var(--space-2);
+}
+
+.threadDivider {
+  margin: var(--space-6) 0 var(--space-8);
+}
+
+.section {
+  margin-bottom: var(--space-10);
+}
+
+.sectionHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+.sectionTitle {
+  font-size: var(--text-2xl);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.collage {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 760px) {
+  .collage {
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: start;
+  }
+
+  .collageStagger {
+    margin-top: var(--space-6);
+  }
+}
+
+.tripleLoose {
+  display: grid;
+  gap: var(--space-5);
+}
+
+@media (min-width: 760px) {
+  .tripleLoose {
+    grid-template-columns: 0.9fr 1.25fr 0.95fr;
+    align-items: start;
+  }
+
+  .midDrop {
+    margin-top: var(--space-5);
+  }
+}
+
+.swatchList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.swatch {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 118px;
+}
+
+.swatchBlock {
+  height: 54px;
+  border: 2.5px solid var(--ink);
+  box-shadow: var(--shadow-sm);
+  border-radius: 6px 10px 5px 9px / 8px 5px 9px 6px;
+}
+
+.swatchName {
+  font-weight: 700;
+  font-size: var(--text-sm);
+}
+
+.swatchMeta {
+  font-family: var(--font-stamp);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+}
+
+.typeSpecimenDisplay {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.5vw, 3.3rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+  margin: var(--space-2) 0 var(--space-4);
+}
+
+.typeSpecimenBody {
+  font-size: var(--text-base);
+  color: var(--ink-soft);
+  max-width: 48ch;
+}
+
+.sliderWrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.slider {
+  width: 100%;
+  accent-color: var(--thread-line);
+  cursor: pointer;
+}
+
+.knotStage {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-4) 0;
+}
+
+.iconGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: var(--space-3);
+}
+
+.iconCell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.85rem 0.4rem;
+  border: 1.5px dashed rgba(17, 17, 17, 0.35);
+  border-radius: 5px 9px 6px 8px;
+  background-color: var(--paper-bright);
+  transition: transform 120ms steps(2, end), background-color 120ms steps(2, end);
+}
+
+.iconCell:hover {
+  transform: rotate(-2deg) translateY(-2px);
+  background-color: var(--paper);
+}
+
+.iconName {
+  font-family: var(--font-stamp);
+  font-size: 0.68rem;
+  color: var(--ink-muted);
+}
+
+.tugDemo {
+  display: grid;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+@media (min-width: 720px) {
+  .tugDemo {
+    grid-template-columns: 1fr 0.7fr 1fr;
+  }
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  letter-spacing: -0.03em;
+  margin: var(--space-2) 0 var(--space-2);
+}
+
+.cardBody {
+  font-size: var(--text-sm);
+  color: var(--ink-soft);
+}
+
+.footerNote {
+  margin-top: var(--space-10);
+  padding-top: var(--space-5);
+  border-top: 2px dashed rgba(17, 17, 17, 0.25);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+}

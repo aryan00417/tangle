@@ -1,0 +1,517 @@
+[
+  {
+    "id": "q01",
+    "type": "chips",
+    "multi": false,
+    "icon": "clock",
+    "tag": "Late hours",
+    "prompt": "It's 3 a.m. and you can't sleep. What do you actually do?",
+    "note": "Honest answers only. Nobody gets matched for saying 'meditate'.",
+    "options": [
+      { "value": "wiki", "label": "Wikipedia rabbit hole" },
+      { "value": "snack", "label": "Standing-at-fridge snack" },
+      { "value": "playlist", "label": "Rebuild a playlist" },
+      { "value": "text", "label": "Text one friend a weird thought" },
+      { "value": "walk", "label": "Go sit outside in a hoodie" }
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "either_or",
+    "icon": "coffee",
+    "tag": "First hang",
+    "prompt": "Better first time meeting in person:",
+    "options": [
+      { "value": "errand", "label": "Grocery run + cheap iced coffee", "sub": "low pressure, side-by-side" },
+      { "value": "dim_bar", "label": "Two chairs in a dim quiet corner", "sub": "eye contact, slightly intense" }
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "slider",
+    "icon": "sliders",
+    "tag": "Social battery",
+    "prompt": "After a loud party, where are you on Sunday?",
+    "min": 0,
+    "max": 100,
+    "leftLabel": "Full goblin mode under a blanket",
+    "rightLabel": "Already texting about brunch",
+    "defaultValue": 35
+  },
+  {
+    "id": "q04",
+    "type": "ranking",
+    "icon": "note",
+    "tag": "Priorities",
+    "prompt": "Rank these for a solid Saturday afternoon:",
+    "note": "Tap arrows to nudge them up or down. Top is your favorite.",
+    "items": [
+      { "id": "thrift", "label": "Digging through thrift racks" },
+      { "id": "nap", "label": "An unscheduled 90-minute nap" },
+      { "id": "bakery", "label": "Walking far for one good pastry" },
+      { "id": "movie", "label": "Matinee movie in an empty row" }
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "chips",
+    "multi": true,
+    "maxSelect": 3,
+    "icon": "chat",
+    "tag": "Texting pace",
+    "prompt": "Which texting habits feel like home to you?",
+    "note": "Pick up to three.",
+    "options": [
+      { "value": "essays", "label": "Six-bubble essays" },
+      { "value": "voice", "label": "Random 40s voice notes" },
+      { "value": "memes", "label": "Links with zero context" },
+      { "value": "slow", "label": "Slow, thoughtful replies" },
+      { "value": "caps", "label": "ALL CAPS when excited" },
+      { "value": "call", "label": "Just call me for 5 mins" }
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "either_or",
+    "icon": "umbrella",
+    "tag": "Weather mood",
+    "prompt": "It suddenly starts pouring on the way home.",
+    "options": [
+      { "value": "run", "label": "Laugh and run for it", "sub": "ruined sneakers, good story" },
+      { "value": "wait", "label": "Duck under an awning and talk", "sub": "buy ten extra minutes" }
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "slider",
+    "icon": "clock",
+    "tag": "Arrival",
+    "prompt": "When you say 'I'll be there at 7'...",
+    "min": 0,
+    "max": 100,
+    "leftLabel": "Already reading the menu at 6:52",
+    "rightLabel": "Still looking for my left shoe at 7:09",
+    "defaultValue": 55
+  },
+  {
+    "id": "q08",
+    "type": "chips",
+    "multi": false,
+    "icon": "music",
+    "tag": "Aux cord",
+    "prompt": "Someone hands you the aux in a quiet car. First move?",
+    "options": [
+      { "value": "safe", "label": "One reliable crowd-pleaser" },
+      { "value": "weird", "label": "Something deeply weird I love" },
+      { "value": "ask", "label": "Interrogate everyone's mood first" },
+      { "value": "pass", "label": "Politely pass it back" }
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "either_or",
+    "icon": "camera",
+    "tag": "Memories",
+    "prompt": "At a tiny basement show, your phone is:",
+    "options": [
+      { "value": "pocket", "label": "Dead in my pocket all night", "sub": "just memory & ringing ears" },
+      { "value": "clip", "label": "Out for one shaky 8-second clip", "sub": "proof we stood there" }
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "chips",
+    "multi": false,
+    "icon": "heart",
+    "tag": "Green flag",
+    "prompt": "A small green flag that immediately softens you:",
+    "options": [
+      { "value": "crosswalk", "label": "Waves at cars when crossing" },
+      { "value": "remembers", "label": "Remembers your oddly specific order" },
+      { "value": "waiter", "label": "Stacks plates neatly before leaving" },
+      { "value": "admits", "label": "Says 'I was wrong' without drama" },
+      { "value": "animals", "label": "Says hi to every stray cat" }
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "slider",
+    "icon": "eye",
+    "tag": "Pacing",
+    "prompt": "How quickly do you like knowing what someone looks like?",
+    "min": 0,
+    "max": 100,
+    "leftLabel": "Keep it blind for a week",
+    "rightLabel": "Show me before we get too deep",
+    "defaultValue": 40
+  },
+  {
+    "id": "q12",
+    "type": "ranking",
+    "icon": "ticket",
+    "tag": "Money well spent",
+    "prompt": "Rank where your last spare $20 goes:",
+    "items": [
+      { "id": "concert", "label": "Door ticket to a band you don't know" },
+      { "id": "book", "label": "Used paperback with margin notes" },
+      { "id": "noodles", "label": "Late-night spicy noodles" },
+      { "id": "film", "label": "A disposable camera or roll of film" }
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "either_or",
+    "icon": "pencil",
+    "tag": "Arguments",
+    "prompt": "When there's a tiny misunderstanding, you'd rather:",
+    "options": [
+      { "value": "now", "label": "Talk it through right away", "sub": "no weird overnight silence" },
+      { "value": "breathe", "label": "Take an hour, then come back kind", "sub": "less chance of snapping" }
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "chips",
+    "multi": true,
+    "maxSelect": 2,
+    "icon": "coffee",
+    "tag": "Morning self",
+    "prompt": "First thing you actually drink when you wake up:",
+    "options": [
+      { "value": "water", "label": "Room-temp water like a survivor" },
+      { "value": "coffee", "label": "Iced coffee in every season" },
+      { "value": "tea", "label": "Hot tea, slow morning" },
+      { "value": "energy", "label": "Something fizzy from a can" },
+      { "value": "nothing", "label": "Straight out the door, vibes only" }
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "slider",
+    "icon": "dice",
+    "tag": "Spontaneity",
+    "prompt": "Someone texts 'meet me at the park in 20?':",
+    "min": 0,
+    "max": 100,
+    "leftLabel": "Need 3 business days notice",
+    "rightLabel": "Shoes are already tied",
+    "defaultValue": 62
+  },
+  {
+    "id": "q16",
+    "type": "chips",
+    "multi": false,
+    "icon": "mask",
+    "tag": "Humor",
+    "prompt": "What actually makes you laugh out loud in public?",
+    "options": [
+      { "value": "dry", "label": "Deadpan, barely a smirk" },
+      { "value": "absurd", "label": "Completely unhinged hypotheticals" },
+      { "value": "story", "label": "Over-committed storytellers" },
+      { "value": "callback", "label": "A tiny callback from 3 days ago" }
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "either_or",
+    "icon": "pin",
+    "tag": "City pace",
+    "prompt": "Ideal evening walk:",
+    "options": [
+      { "value": "lit", "label": "Busy street, neon signs, people-watching", "sub": "ambient noise helps" },
+      { "value": "quiet", "label": "Empty side streets & lit windows", "sub": "making up stories about houses" }
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "chips",
+    "multi": false,
+    "icon": "note",
+    "tag": "Kitchen",
+    "prompt": "What's your honest cooking level?",
+    "options": [
+      { "value": "pasta", "label": "One killer pasta & vibes" },
+      { "value": "experimental", "label": "Never reads recipes twice" },
+      { "value": "cereal", "label": "Toast artist, microwave veteran" },
+      { "value": "feeder", "label": "I cook best for someone else" }
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "slider",
+    "icon": "heart",
+    "tag": "Affection",
+    "prompt": "Showing up for someone looks more like:",
+    "min": 0,
+    "max": 100,
+    "leftLabel": "Quietly doing the annoying errand",
+    "rightLabel": "Saying the mushy thing out loud",
+    "defaultValue": 48
+  },
+  {
+    "id": "q20",
+    "type": "either_or",
+    "icon": "ticket",
+    "tag": "Movies",
+    "prompt": "Halfway through a bad movie on the couch:",
+    "options": [
+      { "value": "commit", "label": "Finish it & roast every line", "sub": "bad art builds character" },
+      { "value": "bail", "label": "Turn it off in 12 minutes", "sub": "life is too short" }
+    ]
+  },
+  {
+    "id": "q21",
+    "type": "ranking",
+    "icon": "dice",
+    "tag": "Chemistry",
+    "prompt": "Rank what keeps you hooked on a chat:",
+    "items": [
+      { "id": "curious", "label": "They ask weird follow-up questions" },
+      { "id": "playful", "label": "Good banter without trying too hard" },
+      { "id": "honest", "label": "Zero performing, just honest answers" },
+      { "id": "shared", "label": "Obsessing over the same niche thing" }
+    ]
+  },
+  {
+    "id": "q22",
+    "type": "chips",
+    "multi": false,
+    "icon": "scissors",
+    "tag": "Handmade",
+    "prompt": "Pick a weirdly romantic gift under $10:",
+    "options": [
+      { "value": "mix", "label": "Burned CD / handpicked playlist" },
+      { "value": "doodle", "label": "A terrible doodle on a receipt" },
+      { "value": "snack", "label": "Their exact obscure gas-station snack" },
+      { "value": "photo", "label": "A photo of something that reminded you" }
+    ]
+  },
+  {
+    "id": "q23",
+    "type": "slider",
+    "icon": "flag",
+    "tag": "Plans",
+    "prompt": "On a trip, you are:",
+    "min": 0,
+    "max": 100,
+    "leftLabel": "Color-coded map spreadsheet",
+    "rightLabel": "Walk toward whoever smells like garlic",
+    "defaultValue": 58
+  },
+  {
+    "id": "q24",
+    "type": "either_or",
+    "icon": "phone",
+    "tag": "Voice",
+    "prompt": "First voice call with a match:",
+    "options": [
+      { "value": "video", "label": "Video roulette, jump in", "sub": "rip off the bandage" },
+      { "value": "audio", "label": "Audio only while pacing my room", "sub": "way less awkward" }
+    ]
+  },
+  {
+    "id": "q25",
+    "type": "chips",
+    "multi": false,
+    "icon": "clock",
+    "tag": "Nostalgia",
+    "prompt": "Which tiny pocket of time feels nicest?",
+    "options": [
+      { "value": "bus", "label": "Empty bus right after sunset" },
+      { "value": "laundry", "label": "Warm laundry folded on the bed" },
+      { "value": "morning", "label": "First quiet hour before the group chat" },
+      { "value": "after", "label": "Walking home after a really good laugh" }
+    ]
+  },
+  {
+    "id": "q26",
+    "type": "chips",
+    "multi": true,
+    "maxSelect": 3,
+    "icon": "spark",
+    "tag": "Energy",
+    "prompt": "Words friends actually use for you (even as a roast):",
+    "options": [
+      { "value": "observant", "label": "Too observant" },
+      { "value": "feral", "label": "Low-key feral" },
+      { "value": "therapist", "label": "Accidental therapist" },
+      { "value": "stubborn", "label": "Charmingly stubborn" },
+      { "value": "late", "label": "Time-blind" },
+      { "value": "soft", "label": "Soft under armor" }
+    ]
+  },
+  {
+    "id": "q27",
+    "type": "either_or",
+    "icon": "lock",
+    "tag": "Space",
+    "prompt": "Parallel play (reading in the same room, silent):",
+    "options": [
+      { "value": "love", "label": "Peak intimacy, do not disturb", "sub": "comfort over chatter" },
+      { "value": "chat", "label": "I'll poke you every 4 minutes", "sub": "look at this sentence" }
+    ]
+  },
+  {
+    "id": "q28",
+    "type": "slider",
+    "icon": "music",
+    "tag": "Volume",
+    "prompt": "Ideal background noise while hanging out:",
+    "min": 0,
+    "max": 100,
+    "leftLabel": "Total quiet / ceiling fan hum",
+    "rightLabel": "Kitchen playlist you can dance to",
+    "defaultValue": 52
+  },
+  {
+    "id": "q29",
+    "type": "chips",
+    "multi": false,
+    "icon": "shield",
+    "tag": "Boundaries",
+    "prompt": "What ends a crush faster than anything?",
+    "options": [
+      { "value": "rude", "label": "Being rude to staff or strangers" },
+      { "value": "mean", "label": "Acting too cool to care about anything" },
+      { "value": "flaky", "label": "Vanishing then acting brand new" },
+      { "value": "listening", "label": "Just waiting for their turn to talk" }
+    ]
+  },
+  {
+    "id": "q30",
+    "type": "either_or",
+    "icon": "coffee",
+    "tag": "Sharing food",
+    "prompt": "Last fry on the shared plate:",
+    "options": [
+      { "value": "split", "label": "Politely tear it in half", "sub": "true diplomacy" },
+      { "value": "give", "label": "Push the plate toward them", "sub": "quietly scoring points" }
+    ]
+  },
+  {
+    "id": "q31",
+    "type": "chips",
+    "multi": false,
+    "icon": "dice",
+    "tag": "In-chat games",
+    "prompt": "Which passing-note game are you starting first?",
+    "options": [
+      { "value": "ttal", "label": "Two Truths and a Lie" },
+      { "value": "wyr", "label": "Would You Rather" },
+      { "value": "knowme", "label": "The Know Me quiz" },
+      { "value": "draw", "label": "Draw-and-guess on a tiny canvas" }
+    ]
+  },
+  {
+    "id": "q32",
+    "type": "slider",
+    "icon": "camera",
+    "tag": "Camera roll",
+    "prompt": "What's actually in your camera roll?",
+    "min": 0,
+    "max": 100,
+    "leftLabel": "90% screenshots & parking spots",
+    "rightLabel": "Blurry skies, friends, and dogs",
+    "defaultValue": 65
+  },
+  {
+    "id": "q33",
+    "type": "either_or",
+    "icon": "pencil",
+    "tag": "Notes",
+    "prompt": "A compliment you'd actually remember:",
+    "options": [
+      { "value": "look", "label": "Something weirdly specific about my style", "sub": "you noticed the socks" },
+      { "value": "mind", "label": "How you feel safe or weird around me", "sub": "stays in my head a week" }
+    ]
+  },
+  {
+    "id": "q34",
+    "type": "ranking",
+    "icon": "pin",
+    "tag": "Second date",
+    "prompt": "Rank these Hub plans for date two:",
+    "items": [
+      { "id": "arcade", "label": "Cheap arcade & terrible soda" },
+      { "id": "museum", "label": "Free gallery + debating one painting" },
+      { "id": "record", "label": "Record shop swap (pick one each)" },
+      { "id": "rooftop", "label": "Takeout on a park bench at dusk" }
+    ]
+  },
+  {
+    "id": "q35",
+    "type": "chips",
+    "multi": false,
+    "icon": "chat",
+    "tag": "Pet peeve",
+    "prompt": "Tiny, harmless hill you will die on:",
+    "options": [
+      { "value": "subtitles", "label": "Subtitles stay ON always" },
+      { "value": "biglight", "label": "The overhead light is illegal" },
+      { "value": "shoes", "label": "Outdoor shoes stop at the door" },
+      { "value": "top", "label": "Sheet tucking is a trap" }
+    ]
+  },
+  {
+    "id": "q36",
+    "type": "slider",
+    "icon": "heart",
+    "tag": "Intention",
+    "prompt": "Right now you're honestly open to:",
+    "min": 0,
+    "max": 100,
+    "leftLabel": "Seeing where one good hang leads",
+    "rightLabel": "Finding my actual favorite person",
+    "defaultValue": 55
+  },
+  {
+    "id": "q37",
+    "type": "either_or",
+    "icon": "clock",
+    "tag": "Sleep",
+    "prompt": "If both of us have nothing to do tomorrow:",
+    "options": [
+      { "value": "stayup", "label": "Stay up way too late talking", "sub": "regret it at noon" },
+      { "value": "early", "label": "Sleep early, grab first-bake coffee", "sub": "quiet streets win" }
+    ]
+  },
+  {
+    "id": "q38",
+    "type": "chips",
+    "multi": false,
+    "icon": "umbrella",
+    "tag": "Comfort",
+    "prompt": "When you're burnt out, please:",
+    "options": [
+      { "value": "bring", "label": "Drop off soup & vanish gently" },
+      { "value": "sit", "label": "Sit beside me and scroll quietly" },
+      { "value": "distract", "label": "Tell me gossipy nonsense immediately" },
+      { "value": "check", "label": "Just send one low-stakes check-in" }
+    ]
+  },
+  {
+    "id": "q39",
+    "type": "either_or",
+    "icon": "eye-off",
+    "tag": "Blind Mode",
+    "prompt": "Pick your opening move behind the paper curtain:",
+    "options": [
+      { "value": "honest", "label": "Tell a tiny embarrassing true story", "sub": "skip the small talk" },
+      { "value": "weird", "label": "Drop an unhinged debate prompt", "sub": "is cereal a soup?" }
+    ]
+  },
+  {
+    "id": "q40",
+    "type": "chips",
+    "multi": false,
+    "icon": "scissors",
+    "tag": "Last stitch",
+    "prompt": "What should someone definitely know before tying a thread with you?",
+    "options": [
+      { "value": "real", "label": "I'm a lot nicer once the nerves fade" },
+      { "value": "slow", "label": "I warm up slow, then all at once" },
+      { "value": "curious", "label": "Tell me your weird niche obsession" },
+      { "value": "kind", "label": "No games, just actually like me back" }
+    ]
+  }
+]

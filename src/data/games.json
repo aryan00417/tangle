@@ -1,0 +1,90 @@
+{
+  "twoTruths": [
+    {
+      "id": "tt_1",
+      "prompt": "Pick the lie:",
+      "statements": [
+        { "id": "a", "text": "I accidentally walked onto a live local news broadcast holding an iced tea.", "isLie": false },
+        { "id": "b", "text": "I still have a library card from a town I haven't lived in since 2016.", "isLie": false },
+        { "id": "c", "text": "I ran a half marathon in thrift-store high-tops last October.", "isLie": true }
+      ],
+      "reveal": "Definitely not running 13 miles in canvas shoes. The news clip is unfortunately real."
+    },
+    {
+      "id": "tt_2",
+      "prompt": "One of these never happened:",
+      "statements": [
+        { "id": "a", "text": "I got locked inside a bookstore bathroom for 20 minutes and made friends through the door.", "isLie": false },
+        { "id": "b", "text": "I can recite the entire first 4 minutes of a 2007 cereal commercial.", "isLie": true },
+        { "id": "c", "text": "I once ate cereal with cold coffee because we ran out of milk.", "isLie": false }
+      ],
+      "reveal": "I cannot recite a cereal ad — the cold coffee cereal happened during finals week."
+    }
+  ],
+  "wouldYouRather": [
+    {
+      "id": "wyr_1",
+      "question": "Pick one forever:",
+      "optionA": "Every café you enter plays one song you secretly hate",
+      "optionB": "Every movie you watch has one person explaining the plot two rows back",
+      "theirPick": "a",
+      "theirNote": "At least I can bring headphones to the café."
+    },
+    {
+      "id": "wyr_2",
+      "question": "Low-stakes curse:",
+      "optionA": "Always arrive 14 minutes early",
+      "optionB": "Always forget one sock inside the dryer",
+      "theirPick": "a",
+      "theirNote": "Give me 14 extra minutes to stare at pastries calmly."
+    },
+    {
+      "id": "wyr_3",
+      "question": "Late-night swap:",
+      "optionA": "Teleport anywhere, but only after 11 p.m.",
+      "optionB": "Never pay for concert tickets again, but every show is standing room",
+      "theirPick": "b",
+      "theirNote": "My knees will forgive me, probably."
+    }
+  ],
+  "knowMe": [
+    {
+      "id": "km_1",
+      "question": "What am I ordering if we hit a diner at 11 p.m.?",
+      "options": [
+        { "id": "a", "label": "Pancakes + black coffee" },
+        { "id": "b", "label": "Garlic fries for the whole table" },
+        { "id": "c", "label": "Grilled cheese & tomato soup" }
+      ],
+      "answer": "b",
+      "note": "Always fries first, debate the rest later."
+    },
+    {
+      "id": "km_2",
+      "question": "How long does it take me to pick a movie?",
+      "options": [
+        { "id": "a", "label": "2 minutes, pure gut" },
+        { "id": "b", "label": "15 minutes of scrolling trailers" },
+        { "id": "c", "label": "40 minutes, then we rewatch something" }
+      ],
+      "answer": "c",
+      "note": "Every single Friday."
+    },
+    {
+      "id": "km_3",
+      "question": "Where is my phone when we actually hang out?",
+      "options": [
+        { "id": "a", "label": "Face down in my pocket" },
+        { "id": "b", "label": "Ready for one blurry sky photo" },
+        { "id": "c", "label": "Dead at 4% since noon" }
+      ],
+      "answer": "a",
+      "note": "Unless there is a stray cat nearby."
+    }
+  ],
+  "roulettePool": [
+    { "id": "r_1", "nickname": "rain_receipt", "pronouns": "she/her", "distance": "1.8 km", "vibe": "Late-night tea & terrible trivia", "variant": "rain_window" },
+    { "id": "r_2", "nickname": "cassette_kid", "pronouns": "he/they", "distance": "3.1 km", "vibe": "Record swaps & empty trains", "variant": "vinyl_balcony" },
+    { "id": "r_3", "nickname": "diner_lamp", "pronouns": "they/them", "distance": "2.4 km", "vibe": "Splitting fries & sci-fi plots", "variant": "late_diner" }
+  ]
+}

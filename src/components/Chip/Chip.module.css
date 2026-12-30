@@ -1,0 +1,82 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  min-height: var(--tap-min);
+  padding: 0.42rem 0.92rem;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  line-height: 1.15;
+  border: 2px solid var(--ink);
+  border-radius: 999px 920px 960px 910px / 900px 980px 920px 999px;
+  background-color: var(--paper-bright);
+  color: var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+  transform: rotate(var(--tilt, 0deg));
+  transition:
+    transform 120ms steps(2, end),
+    background-color 120ms steps(2, end),
+    box-shadow 120ms steps(2, end);
+}
+
+.chip:hover {
+  transform: rotate(calc(var(--tilt, 0deg) * -0.5)) translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.chip:active {
+  transform: translate(1.5px, 1.5px) scale(0.97);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.selected {
+  background-color: var(--ink);
+  color: var(--paper-bright);
+  box-shadow: 2px 2px 0 var(--thread-line);
+}
+
+.soft {
+  border-style: dashed;
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+.soft.selected {
+  background-color: var(--paper-shade);
+  color: var(--ink);
+  border-color: var(--thread);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.static {
+  cursor: default;
+  min-height: 30px;
+  padding: 0.25rem 0.65rem;
+  font-size: var(--text-xs);
+  box-shadow: none;
+}
+
+.static:hover {
+  transform: rotate(var(--tilt, 0deg));
+  box-shadow: none;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--thread-line);
+  flex-shrink: 0;
+}
+
+.softTag {
+  font-family: var(--font-stamp);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 1px 5px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  opacity: 0.85;
+}
